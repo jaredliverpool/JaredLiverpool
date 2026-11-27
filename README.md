@@ -6,7 +6,7 @@ Cybersecurity professional and aspiring Network Engineer currently studying for 
 - **[Variable Length Subnet Masks](https://github.com/jaredliverpool/Variable-Length-Subnet-Masks/edit/main/README.md)**
 - **[Inter-VLAN Routing Using ROAS](https://github.com/jaredliverpool/Inter-VLAN-Routing-using-ROAS/edit/main/README.md)**
 - **[OSPF Part 1](https://github.com/jaredliverpool/OSPF-Part-1/blob/main/README.md)**
-- **[OSPF Part 2](https://github.com/jaredliverpool/OSPF-Part-2)**
+- **[OSPF Part 2](https://github.com/jaredliverpool/OSPF-Part-2/blob/main/README.md)**
 
 ## ⚠️ Vulnerability Management Projects
 
