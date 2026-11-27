@@ -7,6 +7,7 @@ Cybersecurity professional and aspiring Network Engineer currently studying for 
 - **[Inter-VLAN Routing Using ROAS](https://github.com/jaredliverpool/Inter-VLAN-Routing-using-ROAS/edit/main/README.md)**
 - **[OSPF Part 1](https://github.com/jaredliverpool/OSPF-Part-1/blob/main/README.md)**
 - **[OSPF Part 2](https://github.com/jaredliverpool/OSPF-Part-2/blob/main/README.md)**
+- **[DNS](https://github.com/jaredliverpool/DNS/edit/main/README.md)**
 
 ## ⚠️ Vulnerability Management Projects
 
